@@ -67,12 +67,13 @@ class OperatingMode(OSeMOSYSBase):
     ```
     """
 
-    @field_serializer
-    def osemosysdata_serializer(cls, value: Any, serializer_field):
-        if isinstance(value, serializer_field.type_):
+    @field_serializer("emission_activity_ratio")
+    def osemosysdata_serializer(self, value: Any):
+        if value is None:
+            return None
+        if isinstance(value, OSeMOSYSData):
             return value.data
-        else:
-            return value
+        return value
 
     model_config = ConfigDict(extra="forbid")
 

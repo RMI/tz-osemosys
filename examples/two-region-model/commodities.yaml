@@ -20,26 +20,32 @@ commodities:
   - id: coal
     long_name: Coal resource
     is_renewable: false
+    include_in_joint_reserve_margin: true
 
   - id: gas
     long_name: Natural gas resource
     is_renewable: false
+    include_in_joint_reserve_margin: true
 
   - id: solar
     long_name: Solar resource
     is_renewable: true
+    include_in_joint_reserve_margin: true
 
   - id: wind
     long_name: Wind resource
     is_renewable: true
+    include_in_joint_reserve_margin: true
 
   - id: uranium
     long_name: Uranium resource
     is_renewable: false
+    include_in_joint_reserve_margin: true
 
   - id: river
     long_name: River resource
     is_renewable: true
+    include_in_joint_reserve_margin: true
 
   - id: primary-electricity
     long_name: Primary electricity
@@ -48,6 +54,7 @@ commodities:
   - id: secondary-electricity
     long_name: Secondary electricity
     is_renewable: false
+
     # specify annual demands
     demand_annual:
       # define demand for each region

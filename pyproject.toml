@@ -31,10 +31,11 @@ dependencies = [
   "pydantic>2",
   "pydantic-settings",
   "h5py",
-  "xarray",
+  "xarray<2025",
   "orjson",
   "linopy==0.5.5",
   "h5netcdf",
+  "ipykernel>=7.2.0",
 ]
 
 
